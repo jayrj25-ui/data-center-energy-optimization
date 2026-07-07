@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Data Center Energy Management Optimization Framework"
+authors:
+  - family-names: "Rathod"
+    given-names: "Jay"
+    affiliation: "Indian Institute of Technology Kharagpur"
+version: 1.0.0
+date-released: 2026-07-07
+license: MIT
+repository-code: "https://github.com/<your-username>/data-center-energy-optimization"
+abstract: >
+  A rolling-horizon, two-stage linear programming framework for
+  renewable-powered data centers that jointly schedules server
+  consolidation, workload deferral, UPS battery arbitrage, and solar
+  self-consumption at hourly resolution across a full year (8,760 hours).
+  Corrects a PUE-consolidation modeling inconsistency present in prior
+  literature and adds an explicit peak-demand guard constraint.
+keywords:
+  - data center energy management
+  - linear programming
+  - multi-objective optimization
+  - server consolidation
+  - demand response
+  - renewable energy integration
+  - operations research
